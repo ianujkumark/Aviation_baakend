@@ -1,0 +1,1377 @@
+2025-10-18T06:00:50.547Z - Error: ErrorLogger test
+    at Context.<anonymous> (D:\FBWebService_toTrainee\test\codeverification.spec.js:1:10509)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:372:21)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at Runner.runTest (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:455:10)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:573:12
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:369:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:379:7
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:303:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:342:7
+    at done (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:319:5)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:395:7)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:317:10)
+    at Immediate._onImmediate (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:347:5)
+    at process.processImmediate (node:internal/timers:485:21)
+
+2025-10-18T06:00:50.550Z - Error: ErrorLogger test
+    at Context.<anonymous> (D:\FBWebService_toTrainee\test\codeverification.spec.js:1:10688)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:372:21)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at Runner.runTest (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:455:10)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:573:12
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:369:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:379:7
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:303:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:342:7
+    at done (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:319:5)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:395:7)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:317:10)
+    at Immediate._onImmediate (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:347:5)
+    at process.processImmediate (node:internal/timers:485:21)
+
+2025-10-18T06:00:50.551Z - Error: ErrorLogger test
+    at Context.<anonymous> (D:\FBWebService_toTrainee\test\codeverification.spec.js:1:10896)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:372:21)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at Runner.runTest (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:455:10)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:573:12
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:369:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:379:7
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:303:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:342:7
+    at done (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:319:5)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:395:7)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:317:10)
+    at Immediate._onImmediate (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:347:5)
+    at process.processImmediate (node:internal/timers:485:21)
+
+2025-10-18T06:01:20.523Z - Error: ErrorLogger test
+    at Context.<anonymous> (D:\FBWebService_toTrainee\test\codeverification.spec.js:1:10509)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:372:21)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at Runner.runTest (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:455:10)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:573:12
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:369:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:379:7
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:303:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:342:7
+    at done (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:319:5)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:395:7)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:317:10)
+    at Immediate._onImmediate (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:347:5)
+    at process.processImmediate (node:internal/timers:485:21)
+
+2025-10-18T06:01:20.525Z - Error: ErrorLogger test
+    at Context.<anonymous> (D:\FBWebService_toTrainee\test\codeverification.spec.js:1:10688)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:372:21)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at Runner.runTest (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:455:10)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:573:12
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:369:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:379:7
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:303:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:342:7
+    at done (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:319:5)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:395:7)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:317:10)
+    at Immediate._onImmediate (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:347:5)
+    at process.processImmediate (node:internal/timers:485:21)
+
+2025-10-18T06:01:20.527Z - Error: ErrorLogger test
+    at Context.<anonymous> (D:\FBWebService_toTrainee\test\codeverification.spec.js:1:10896)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:372:21)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at Runner.runTest (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:455:10)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:573:12
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:369:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:379:7
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:303:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:342:7
+    at done (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:319:5)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:395:7)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:317:10)
+    at Immediate._onImmediate (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:347:5)
+    at process.processImmediate (node:internal/timers:485:21)
+
+2025-10-18T06:03:21.052Z - Error: ErrorLogger test
+    at Context.<anonymous> (D:\FBWebService_toTrainee\test\codeverification.spec.js:1:10509)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:372:21)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at Runner.runTest (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:455:10)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:573:12
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:369:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:379:7
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:303:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:342:7
+    at done (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:319:5)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:395:7)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:317:10)
+    at Immediate._onImmediate (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:347:5)
+    at process.processImmediate (node:internal/timers:485:21)
+
+2025-10-18T06:03:21.053Z - Error: ErrorLogger test
+    at Context.<anonymous> (D:\FBWebService_toTrainee\test\codeverification.spec.js:1:10688)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:372:21)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at Runner.runTest (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:455:10)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:573:12
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:369:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:379:7
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:303:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:342:7
+    at done (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:319:5)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:395:7)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:317:10)
+    at Immediate._onImmediate (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:347:5)
+    at process.processImmediate (node:internal/timers:485:21)
+
+2025-10-18T06:03:21.054Z - Error: ErrorLogger test
+    at Context.<anonymous> (D:\FBWebService_toTrainee\test\codeverification.spec.js:1:10896)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:372:21)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at Runner.runTest (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:455:10)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:573:12
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:369:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:379:7
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:303:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:342:7
+    at done (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:319:5)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:395:7)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:317:10)
+    at Immediate._onImmediate (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:347:5)
+    at process.processImmediate (node:internal/timers:485:21)
+
+2025-10-18T06:03:39.825Z - Error: ErrorLogger test
+    at Context.<anonymous> (D:\FBWebService_toTrainee\test\codeverification.spec.js:1:10509)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:372:21)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at Runner.runTest (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:455:10)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:573:12
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:369:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:379:7
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:303:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:342:7
+    at done (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:319:5)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:395:7)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:317:10)
+    at Immediate._onImmediate (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:347:5)
+    at process.processImmediate (node:internal/timers:485:21)
+
+2025-10-18T06:03:39.827Z - Error: ErrorLogger test
+    at Context.<anonymous> (D:\FBWebService_toTrainee\test\codeverification.spec.js:1:10688)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:372:21)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at Runner.runTest (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:455:10)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:573:12
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:369:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:379:7
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:303:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:342:7
+    at done (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:319:5)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:395:7)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:317:10)
+    at Immediate._onImmediate (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:347:5)
+    at process.processImmediate (node:internal/timers:485:21)
+
+2025-10-18T06:03:39.832Z - Error: ErrorLogger test
+    at Context.<anonymous> (D:\FBWebService_toTrainee\test\codeverification.spec.js:1:10896)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:372:21)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at Runner.runTest (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:455:10)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:573:12
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:369:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:379:7
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:303:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:342:7
+    at done (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:319:5)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:395:7)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:317:10)
+    at Immediate._onImmediate (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:347:5)
+    at process.processImmediate (node:internal/timers:485:21)
+
+2025-10-18T06:03:53.871Z - Error: ErrorLogger test
+    at Context.<anonymous> (D:\FBWebService_toTrainee\test\codeverification.spec.js:1:10509)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:372:21)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at Runner.runTest (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:455:10)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:573:12
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:369:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:379:7
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:303:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:342:7
+    at done (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:319:5)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:395:7)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:317:10)
+    at Immediate._onImmediate (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:347:5)
+    at process.processImmediate (node:internal/timers:485:21)
+
+2025-10-18T06:03:53.872Z - Error: ErrorLogger test
+    at Context.<anonymous> (D:\FBWebService_toTrainee\test\codeverification.spec.js:1:10688)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:372:21)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at Runner.runTest (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:455:10)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:573:12
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:369:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:379:7
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:303:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:342:7
+    at done (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:319:5)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:395:7)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:317:10)
+    at Immediate._onImmediate (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:347:5)
+    at process.processImmediate (node:internal/timers:485:21)
+
+2025-10-18T06:03:53.873Z - Error: ErrorLogger test
+    at Context.<anonymous> (D:\FBWebService_toTrainee\test\codeverification.spec.js:1:10896)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:372:21)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at Runner.runTest (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:455:10)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:573:12
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:369:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:379:7
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:303:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:342:7
+    at done (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:319:5)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:395:7)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:317:10)
+    at Immediate._onImmediate (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:347:5)
+    at process.processImmediate (node:internal/timers:485:21)
+
+2025-10-18T06:04:05.168Z - Error: ErrorLogger test
+    at Context.<anonymous> (D:\FBWebService_toTrainee\test\codeverification.spec.js:1:10509)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:372:21)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at Runner.runTest (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:455:10)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:573:12
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:369:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:379:7
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:303:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:342:7
+    at done (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:319:5)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:395:7)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:317:10)
+    at Immediate._onImmediate (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:347:5)
+    at process.processImmediate (node:internal/timers:485:21)
+
+2025-10-18T06:04:05.169Z - Error: ErrorLogger test
+    at Context.<anonymous> (D:\FBWebService_toTrainee\test\codeverification.spec.js:1:10688)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:372:21)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at Runner.runTest (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:455:10)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:573:12
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:369:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:379:7
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:303:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:342:7
+    at done (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:319:5)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:395:7)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:317:10)
+    at Immediate._onImmediate (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:347:5)
+    at process.processImmediate (node:internal/timers:485:21)
+
+2025-10-18T06:04:05.171Z - Error: ErrorLogger test
+    at Context.<anonymous> (D:\FBWebService_toTrainee\test\codeverification.spec.js:1:10896)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:372:21)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at Runner.runTest (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:455:10)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:573:12
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:369:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:379:7
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:303:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:342:7
+    at done (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:319:5)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:395:7)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:317:10)
+    at Immediate._onImmediate (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:347:5)
+    at process.processImmediate (node:internal/timers:485:21)
+
+2025-10-18T06:04:11.976Z - Error: ErrorLogger test
+    at Context.<anonymous> (D:\FBWebService_toTrainee\test\codeverification.spec.js:1:10509)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:372:21)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at Runner.runTest (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:455:10)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:573:12
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:369:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:379:7
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:303:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:342:7
+    at done (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:319:5)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:395:7)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:317:10)
+    at Immediate._onImmediate (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:347:5)
+    at process.processImmediate (node:internal/timers:485:21)
+
+2025-10-18T06:04:11.979Z - Error: ErrorLogger test
+    at Context.<anonymous> (D:\FBWebService_toTrainee\test\codeverification.spec.js:1:10688)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:372:21)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at Runner.runTest (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:455:10)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:573:12
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:369:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:379:7
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:303:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:342:7
+    at done (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:319:5)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:395:7)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:317:10)
+    at Immediate._onImmediate (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:347:5)
+    at process.processImmediate (node:internal/timers:485:21)
+
+2025-10-18T06:04:11.979Z - Error: ErrorLogger test
+    at Context.<anonymous> (D:\FBWebService_toTrainee\test\codeverification.spec.js:1:10896)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:372:21)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at Runner.runTest (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:455:10)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:573:12
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:369:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:379:7
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:303:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:342:7
+    at done (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:319:5)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:395:7)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:317:10)
+    at Immediate._onImmediate (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:347:5)
+    at process.processImmediate (node:internal/timers:485:21)
+
+2025-10-18T06:23:29.574Z - Error: ErrorLogger test
+    at Context.<anonymous> (D:\FBWebService_toTrainee\test\codeverification.spec.js:1:10509)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:372:21)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at Runner.runTest (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:455:10)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:573:12
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:369:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:379:7
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:303:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:342:7
+    at done (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:319:5)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:395:7)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:317:10)
+    at Immediate._onImmediate (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:347:5)
+    at process.processImmediate (node:internal/timers:485:21)
+
+2025-10-18T06:23:29.576Z - Error: ErrorLogger test
+    at Context.<anonymous> (D:\FBWebService_toTrainee\test\codeverification.spec.js:1:10688)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:372:21)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at Runner.runTest (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:455:10)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:573:12
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:369:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:379:7
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:303:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:342:7
+    at done (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:319:5)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:395:7)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:317:10)
+    at Immediate._onImmediate (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:347:5)
+    at process.processImmediate (node:internal/timers:485:21)
+
+2025-10-18T06:23:29.576Z - Error: ErrorLogger test
+    at Context.<anonymous> (D:\FBWebService_toTrainee\test\codeverification.spec.js:1:10896)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:372:21)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at Runner.runTest (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:455:10)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:573:12
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:369:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:379:7
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:303:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:342:7
+    at done (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:319:5)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:395:7)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:317:10)
+    at Immediate._onImmediate (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:347:5)
+    at process.processImmediate (node:internal/timers:485:21)
+
+2025-10-18T06:31:25.568Z - Error: ErrorLogger test
+    at Context.<anonymous> (D:\FBWebService_toTrainee\test\codeverification.spec.js:1:10509)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:372:21)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at Runner.runTest (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:455:10)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:573:12
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:369:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:379:7
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:303:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:342:7
+    at done (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:319:5)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:395:7)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:317:10)
+    at Immediate._onImmediate (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:347:5)
+    at process.processImmediate (node:internal/timers:485:21)
+
+2025-10-18T06:31:25.571Z - Error: ErrorLogger test
+    at Context.<anonymous> (D:\FBWebService_toTrainee\test\codeverification.spec.js:1:10688)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:372:21)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at Runner.runTest (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:455:10)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:573:12
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:369:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:379:7
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:303:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:342:7
+    at done (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:319:5)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:395:7)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:317:10)
+    at Immediate._onImmediate (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:347:5)
+    at process.processImmediate (node:internal/timers:485:21)
+
+2025-10-18T06:31:25.571Z - Error: ErrorLogger test
+    at Context.<anonymous> (D:\FBWebService_toTrainee\test\codeverification.spec.js:1:10896)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:372:21)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at Runner.runTest (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:455:10)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:573:12
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:369:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:379:7
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:303:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:342:7
+    at done (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:319:5)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:395:7)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:317:10)
+    at Immediate._onImmediate (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:347:5)
+    at process.processImmediate (node:internal/timers:485:21)
+
+2025-10-19T09:16:28.989Z - Error: ErrorLogger test
+    at Context.<anonymous> (D:\FBWebService_toTrainee\test\codeverification.spec.js:1:10509)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:372:21)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at Runner.runTest (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:455:10)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:573:12
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:369:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:379:7
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:303:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:342:7
+    at done (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:319:5)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:395:7)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:317:10)
+    at Immediate._onImmediate (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:347:5)
+    at process.processImmediate (node:internal/timers:485:21)
+
+2025-10-19T09:16:28.992Z - Error: ErrorLogger test
+    at Context.<anonymous> (D:\FBWebService_toTrainee\test\codeverification.spec.js:1:10688)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:372:21)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at Runner.runTest (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:455:10)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:573:12
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:369:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:379:7
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:303:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:342:7
+    at done (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:319:5)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:395:7)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:317:10)
+    at Immediate._onImmediate (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:347:5)
+    at process.processImmediate (node:internal/timers:485:21)
+
+2025-10-19T09:16:28.993Z - Error: ErrorLogger test
+    at Context.<anonymous> (D:\FBWebService_toTrainee\test\codeverification.spec.js:1:10896)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:372:21)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at Runner.runTest (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:455:10)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:573:12
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:369:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:379:7
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:303:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:342:7
+    at done (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:319:5)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:395:7)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:317:10)
+    at Immediate._onImmediate (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:347:5)
+    at process.processImmediate (node:internal/timers:485:21)
+
+2025-10-19T09:43:25.291Z - Error: ErrorLogger test
+    at Context.<anonymous> (D:\FBWebService_toTrainee\test\codeverification.spec.js:1:10509)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:372:21)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at Runner.runTest (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:455:10)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:573:12
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:369:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:379:7
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:303:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:342:7
+    at done (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:319:5)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:395:7)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:317:10)
+    at Immediate._onImmediate (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:347:5)
+    at process.processImmediate (node:internal/timers:485:21)
+
+2025-10-19T09:43:25.293Z - Error: ErrorLogger test
+    at Context.<anonymous> (D:\FBWebService_toTrainee\test\codeverification.spec.js:1:10688)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:372:21)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at Runner.runTest (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:455:10)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:573:12
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:369:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:379:7
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:303:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:342:7
+    at done (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:319:5)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:395:7)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:317:10)
+    at Immediate._onImmediate (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:347:5)
+    at process.processImmediate (node:internal/timers:485:21)
+
+2025-10-19T09:43:25.293Z - Error: ErrorLogger test
+    at Context.<anonymous> (D:\FBWebService_toTrainee\test\codeverification.spec.js:1:10896)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:372:21)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at Runner.runTest (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:455:10)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:573:12
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:369:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:379:7
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:303:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:342:7
+    at done (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:319:5)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:395:7)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:317:10)
+    at Immediate._onImmediate (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:347:5)
+    at process.processImmediate (node:internal/timers:485:21)
+
+2025-10-19T10:16:32.027Z - Error: ErrorLogger test
+    at Context.<anonymous> (D:\FBWebService_toTrainee\test\codeverification.spec.js:1:10509)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:372:21)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at Runner.runTest (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:455:10)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:573:12
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:369:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:379:7
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:303:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:342:7
+    at done (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:319:5)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:395:7)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:317:10)
+    at Immediate._onImmediate (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:347:5)
+    at process.processImmediate (node:internal/timers:485:21)
+
+2025-10-19T10:16:32.030Z - Error: ErrorLogger test
+    at Context.<anonymous> (D:\FBWebService_toTrainee\test\codeverification.spec.js:1:10688)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:372:21)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at Runner.runTest (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:455:10)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:573:12
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:369:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:379:7
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:303:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:342:7
+    at done (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:319:5)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:395:7)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:317:10)
+    at Immediate._onImmediate (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:347:5)
+    at process.processImmediate (node:internal/timers:485:21)
+
+2025-10-19T10:16:32.030Z - Error: ErrorLogger test
+    at Context.<anonymous> (D:\FBWebService_toTrainee\test\codeverification.spec.js:1:10896)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:372:21)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at Runner.runTest (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:455:10)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:573:12
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:369:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:379:7
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:303:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:342:7
+    at done (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:319:5)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:395:7)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:317:10)
+    at Immediate._onImmediate (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:347:5)
+    at process.processImmediate (node:internal/timers:485:21)
+
+2025-10-19T10:17:21.172Z - Error: ErrorLogger test
+    at Context.<anonymous> (D:\FBWebService_toTrainee\test\codeverification.spec.js:1:10509)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:372:21)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at Runner.runTest (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:455:10)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:573:12
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:369:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:379:7
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:303:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:342:7
+    at done (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:319:5)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:395:7)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:317:10)
+    at Immediate._onImmediate (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:347:5)
+    at process.processImmediate (node:internal/timers:485:21)
+
+2025-10-19T10:17:21.174Z - Error: ErrorLogger test
+    at Context.<anonymous> (D:\FBWebService_toTrainee\test\codeverification.spec.js:1:10688)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:372:21)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at Runner.runTest (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:455:10)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:573:12
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:369:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:379:7
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:303:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:342:7
+    at done (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:319:5)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:395:7)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:317:10)
+    at Immediate._onImmediate (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:347:5)
+    at process.processImmediate (node:internal/timers:485:21)
+
+2025-10-19T10:17:21.174Z - Error: ErrorLogger test
+    at Context.<anonymous> (D:\FBWebService_toTrainee\test\codeverification.spec.js:1:10896)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:372:21)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at Runner.runTest (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:455:10)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:573:12
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:369:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:379:7
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:303:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:342:7
+    at done (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:319:5)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:395:7)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:317:10)
+    at Immediate._onImmediate (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:347:5)
+    at process.processImmediate (node:internal/timers:485:21)
+
+2025-10-19T10:18:58.281Z - Error: ErrorLogger test
+    at Context.<anonymous> (D:\FBWebService_toTrainee\test\codeverification.spec.js:1:10509)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:372:21)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at Runner.runTest (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:455:10)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:573:12
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:369:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:379:7
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:303:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:342:7
+    at done (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:319:5)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:395:7)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:317:10)
+    at Immediate._onImmediate (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:347:5)
+    at process.processImmediate (node:internal/timers:485:21)
+
+2025-10-19T10:18:58.282Z - Error: ErrorLogger test
+    at Context.<anonymous> (D:\FBWebService_toTrainee\test\codeverification.spec.js:1:10688)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:372:21)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at Runner.runTest (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:455:10)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:573:12
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:369:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:379:7
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:303:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:342:7
+    at done (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:319:5)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:395:7)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:317:10)
+    at Immediate._onImmediate (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:347:5)
+    at process.processImmediate (node:internal/timers:485:21)
+
+2025-10-19T10:18:58.282Z - Error: ErrorLogger test
+    at Context.<anonymous> (D:\FBWebService_toTrainee\test\codeverification.spec.js:1:10896)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:372:21)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at Runner.runTest (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:455:10)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:573:12
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:369:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:379:7
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:303:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:342:7
+    at done (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:319:5)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:395:7)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:317:10)
+    at Immediate._onImmediate (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:347:5)
+    at process.processImmediate (node:internal/timers:485:21)
+
+2025-10-19T10:51:16.397Z - Error: ErrorLogger test
+    at Context.<anonymous> (D:\FBWebService_toTrainee\test\codeverification.spec.js:1:10509)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:372:21)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at Runner.runTest (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:455:10)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:573:12
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:369:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:379:7
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:303:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:342:7
+    at done (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:319:5)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:395:7)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:317:10)
+    at Immediate._onImmediate (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:347:5)
+    at process.processImmediate (node:internal/timers:485:21)
+
+2025-10-19T10:51:16.400Z - Error: ErrorLogger test
+    at Context.<anonymous> (D:\FBWebService_toTrainee\test\codeverification.spec.js:1:10688)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:372:21)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at Runner.runTest (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:455:10)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:573:12
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:369:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:379:7
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:303:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:342:7
+    at done (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:319:5)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:395:7)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:317:10)
+    at Immediate._onImmediate (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:347:5)
+    at process.processImmediate (node:internal/timers:485:21)
+
+2025-10-19T10:51:16.400Z - Error: ErrorLogger test
+    at Context.<anonymous> (D:\FBWebService_toTrainee\test\codeverification.spec.js:1:10896)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:372:21)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at Runner.runTest (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:455:10)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:573:12
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:369:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:379:7
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:303:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:342:7
+    at done (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:319:5)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:395:7)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:317:10)
+    at Immediate._onImmediate (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:347:5)
+    at process.processImmediate (node:internal/timers:485:21)
+
+2025-10-19T10:55:57.425Z - Error: ErrorLogger test
+    at Context.<anonymous> (D:\FBWebService_toTrainee\test\codeverification.spec.js:1:10509)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:372:21)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at Runner.runTest (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:455:10)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:573:12
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:369:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:379:7
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:303:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:342:7
+    at done (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:319:5)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:395:7)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:317:10)
+    at Immediate._onImmediate (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:347:5)
+    at process.processImmediate (node:internal/timers:485:21)
+
+2025-10-19T10:55:57.428Z - Error: ErrorLogger test
+    at Context.<anonymous> (D:\FBWebService_toTrainee\test\codeverification.spec.js:1:10688)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:372:21)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at Runner.runTest (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:455:10)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:573:12
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:369:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:379:7
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:303:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:342:7
+    at done (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:319:5)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:395:7)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:317:10)
+    at Immediate._onImmediate (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:347:5)
+    at process.processImmediate (node:internal/timers:485:21)
+
+2025-10-19T10:55:57.429Z - Error: ErrorLogger test
+    at Context.<anonymous> (D:\FBWebService_toTrainee\test\codeverification.spec.js:1:10896)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:372:21)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at Runner.runTest (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:455:10)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:573:12
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:369:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:379:7
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:303:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:342:7
+    at done (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:319:5)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:395:7)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:317:10)
+    at Immediate._onImmediate (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:347:5)
+    at process.processImmediate (node:internal/timers:485:21)
+
+2025-10-19T10:56:30.972Z - Error: ErrorLogger test
+    at Context.<anonymous> (D:\FBWebService_toTrainee\test\codeverification.spec.js:1:10509)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:372:21)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at Runner.runTest (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:455:10)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:573:12
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:369:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:379:7
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:303:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:342:7
+    at done (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:319:5)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:395:7)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:317:10)
+    at Immediate._onImmediate (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:347:5)
+    at process.processImmediate (node:internal/timers:485:21)
+
+2025-10-19T10:56:30.975Z - Error: ErrorLogger test
+    at Context.<anonymous> (D:\FBWebService_toTrainee\test\codeverification.spec.js:1:10688)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:372:21)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at Runner.runTest (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:455:10)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:573:12
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:369:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:379:7
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:303:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:342:7
+    at done (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:319:5)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:395:7)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:317:10)
+    at Immediate._onImmediate (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:347:5)
+    at process.processImmediate (node:internal/timers:485:21)
+
+2025-10-19T10:56:30.976Z - Error: ErrorLogger test
+    at Context.<anonymous> (D:\FBWebService_toTrainee\test\codeverification.spec.js:1:10896)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:372:21)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at Runner.runTest (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:455:10)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:573:12
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:369:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:379:7
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:303:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:342:7
+    at done (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:319:5)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:395:7)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:317:10)
+    at Immediate._onImmediate (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:347:5)
+    at process.processImmediate (node:internal/timers:485:21)
+
+2025-10-19T12:57:42.856Z - Error: ErrorLogger test
+    at Context.<anonymous> (D:\FBWebService_toTrainee\test\codeverification.spec.js:1:10509)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:372:21)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at Runner.runTest (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:455:10)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:573:12
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:369:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:379:7
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:303:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:342:7
+    at done (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:319:5)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:395:7)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:317:10)
+    at Immediate._onImmediate (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:347:5)
+    at process.processImmediate (node:internal/timers:485:21)
+
+2025-10-19T12:57:42.857Z - Error: ErrorLogger test
+    at Context.<anonymous> (D:\FBWebService_toTrainee\test\codeverification.spec.js:1:10688)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:372:21)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at Runner.runTest (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:455:10)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:573:12
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:369:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:379:7
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:303:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:342:7
+    at done (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:319:5)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:395:7)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:317:10)
+    at Immediate._onImmediate (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:347:5)
+    at process.processImmediate (node:internal/timers:485:21)
+
+2025-10-19T12:57:42.858Z - Error: ErrorLogger test
+    at Context.<anonymous> (D:\FBWebService_toTrainee\test\codeverification.spec.js:1:10896)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:372:21)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at Runner.runTest (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:455:10)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:573:12
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:369:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:379:7
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:303:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:342:7
+    at done (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:319:5)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:395:7)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:317:10)
+    at Immediate._onImmediate (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:347:5)
+    at process.processImmediate (node:internal/timers:485:21)
+
+2025-10-19T12:57:56.229Z - Error: ErrorLogger test
+    at Context.<anonymous> (D:\FBWebService_toTrainee\test\codeverification.spec.js:1:10509)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:372:21)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at Runner.runTest (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:455:10)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:573:12
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:369:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:379:7
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:303:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:342:7
+    at done (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:319:5)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:395:7)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:317:10)
+    at Immediate._onImmediate (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:347:5)
+    at process.processImmediate (node:internal/timers:485:21)
+
+2025-10-19T12:57:56.231Z - Error: ErrorLogger test
+    at Context.<anonymous> (D:\FBWebService_toTrainee\test\codeverification.spec.js:1:10688)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:372:21)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at Runner.runTest (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:455:10)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:573:12
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:369:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:379:7
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:303:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:342:7
+    at done (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:319:5)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:395:7)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:317:10)
+    at Immediate._onImmediate (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:347:5)
+    at process.processImmediate (node:internal/timers:485:21)
+
+2025-10-19T12:57:56.231Z - Error: ErrorLogger test
+    at Context.<anonymous> (D:\FBWebService_toTrainee\test\codeverification.spec.js:1:10896)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:372:21)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at Runner.runTest (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:455:10)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:573:12
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:369:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:379:7
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:303:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:342:7
+    at done (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:319:5)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:395:7)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:317:10)
+    at Immediate._onImmediate (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:347:5)
+    at process.processImmediate (node:internal/timers:485:21)
+
+2025-10-19T12:59:46.942Z - Error: ErrorLogger test
+    at Context.<anonymous> (D:\FBWebService_toTrainee\test\codeverification.spec.js:1:10509)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:372:21)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at Runner.runTest (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:455:10)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:573:12
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:369:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:379:7
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:303:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:342:7
+    at done (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:319:5)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:395:7)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:317:10)
+    at Immediate._onImmediate (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:347:5)
+    at process.processImmediate (node:internal/timers:485:21)
+
+2025-10-19T12:59:46.943Z - Error: ErrorLogger test
+    at Context.<anonymous> (D:\FBWebService_toTrainee\test\codeverification.spec.js:1:10688)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:372:21)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at Runner.runTest (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:455:10)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:573:12
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:369:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:379:7
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:303:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:342:7
+    at done (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:319:5)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:395:7)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:317:10)
+    at Immediate._onImmediate (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:347:5)
+    at process.processImmediate (node:internal/timers:485:21)
+
+2025-10-19T12:59:46.944Z - Error: ErrorLogger test
+    at Context.<anonymous> (D:\FBWebService_toTrainee\test\codeverification.spec.js:1:10896)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:372:21)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at Runner.runTest (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:455:10)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:573:12
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:369:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:379:7
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:303:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:342:7
+    at done (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:319:5)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:395:7)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:317:10)
+    at Immediate._onImmediate (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:347:5)
+    at process.processImmediate (node:internal/timers:485:21)
+
+2025-10-19T13:12:43.652Z - Error: ErrorLogger test
+    at Context.<anonymous> (D:\FBWebService_toTrainee\test\codeverification.spec.js:1:10509)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:372:21)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at Runner.runTest (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:455:10)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:573:12
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:369:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:379:7
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:303:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:342:7
+    at done (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:319:5)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:395:7)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:317:10)
+    at Immediate._onImmediate (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:347:5)
+    at process.processImmediate (node:internal/timers:485:21)
+
+2025-10-19T13:12:43.655Z - Error: ErrorLogger test
+    at Context.<anonymous> (D:\FBWebService_toTrainee\test\codeverification.spec.js:1:10688)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:372:21)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at Runner.runTest (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:455:10)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:573:12
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:369:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:379:7
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:303:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:342:7
+    at done (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:319:5)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:395:7)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:317:10)
+    at Immediate._onImmediate (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:347:5)
+    at process.processImmediate (node:internal/timers:485:21)
+
+2025-10-19T13:12:43.655Z - Error: ErrorLogger test
+    at Context.<anonymous> (D:\FBWebService_toTrainee\test\codeverification.spec.js:1:10896)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:372:21)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at Runner.runTest (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:455:10)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:573:12
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:369:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:379:7
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:303:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:342:7
+    at done (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:319:5)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:395:7)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:317:10)
+    at Immediate._onImmediate (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:347:5)
+    at process.processImmediate (node:internal/timers:485:21)
+
+2025-10-19T13:14:56.863Z - Error: ErrorLogger test
+    at Context.<anonymous> (D:\FBWebService_toTrainee\test\codeverification.spec.js:1:10509)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:372:21)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at Runner.runTest (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:455:10)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:573:12
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:369:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:379:7
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:303:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:342:7
+    at done (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:319:5)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:395:7)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:317:10)
+    at Immediate._onImmediate (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:347:5)
+    at process.processImmediate (node:internal/timers:485:21)
+
+2025-10-19T13:14:56.864Z - Error: ErrorLogger test
+    at Context.<anonymous> (D:\FBWebService_toTrainee\test\codeverification.spec.js:1:10688)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:372:21)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at Runner.runTest (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:455:10)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:573:12
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:369:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:379:7
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:303:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:342:7
+    at done (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:319:5)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:395:7)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:317:10)
+    at Immediate._onImmediate (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:347:5)
+    at process.processImmediate (node:internal/timers:485:21)
+
+2025-10-19T13:14:56.865Z - Error: ErrorLogger test
+    at Context.<anonymous> (D:\FBWebService_toTrainee\test\codeverification.spec.js:1:10896)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:372:21)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at Runner.runTest (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:455:10)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:573:12
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:369:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:379:7
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:303:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:342:7
+    at done (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:319:5)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:395:7)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:317:10)
+    at Immediate._onImmediate (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:347:5)
+    at process.processImmediate (node:internal/timers:485:21)
+
+2025-10-19T13:15:51.969Z - Error: ErrorLogger test
+    at Context.<anonymous> (D:\FBWebService_toTrainee\test\codeverification.spec.js:1:10509)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:372:21)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at Runner.runTest (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:455:10)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:573:12
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:369:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:379:7
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:303:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:342:7
+    at done (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:319:5)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:395:7)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:317:10)
+    at Immediate._onImmediate (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:347:5)
+    at process.processImmediate (node:internal/timers:485:21)
+
+2025-10-19T13:15:51.971Z - Error: ErrorLogger test
+    at Context.<anonymous> (D:\FBWebService_toTrainee\test\codeverification.spec.js:1:10688)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:372:21)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at Runner.runTest (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:455:10)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:573:12
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:369:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:379:7
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:303:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:342:7
+    at done (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:319:5)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:395:7)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:317:10)
+    at Immediate._onImmediate (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:347:5)
+    at process.processImmediate (node:internal/timers:485:21)
+
+2025-10-19T13:15:51.971Z - Error: ErrorLogger test
+    at Context.<anonymous> (D:\FBWebService_toTrainee\test\codeverification.spec.js:1:10896)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:372:21)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at Runner.runTest (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:455:10)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:573:12
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:369:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:379:7
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:303:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:342:7
+    at done (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:319:5)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:395:7)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:317:10)
+    at Immediate._onImmediate (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:347:5)
+    at process.processImmediate (node:internal/timers:485:21)
+
+2025-10-19T17:08:43.430Z - Error: ErrorLogger test
+    at Context.<anonymous> (D:\FBWebService_toTrainee\test\codeverification.spec.js:1:10509)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:372:21)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at Runner.runTest (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:455:10)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:573:12
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:369:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:379:7
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:303:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:342:7
+    at done (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:319:5)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:395:7)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:317:10)
+    at Immediate._onImmediate (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:347:5)
+    at process.processImmediate (node:internal/timers:485:21)
+
+2025-10-19T17:08:43.432Z - Error: ErrorLogger test
+    at Context.<anonymous> (D:\FBWebService_toTrainee\test\codeverification.spec.js:1:10688)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:372:21)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at Runner.runTest (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:455:10)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:573:12
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:369:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:379:7
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:303:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:342:7
+    at done (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:319:5)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:395:7)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:317:10)
+    at Immediate._onImmediate (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:347:5)
+    at process.processImmediate (node:internal/timers:485:21)
+
+2025-10-19T17:08:43.434Z - Error: ErrorLogger test
+    at Context.<anonymous> (D:\FBWebService_toTrainee\test\codeverification.spec.js:1:10896)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:372:21)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at Runner.runTest (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:455:10)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:573:12
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:369:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:379:7
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:303:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:342:7
+    at done (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:319:5)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:395:7)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:317:10)
+    at Immediate._onImmediate (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:347:5)
+    at process.processImmediate (node:internal/timers:485:21)
+
+2025-10-19T17:21:19.174Z - Error: ErrorLogger test
+    at Context.<anonymous> (D:\FBWebService_toTrainee\test\codeverification.spec.js:1:10509)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:372:21)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at Runner.runTest (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:455:10)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:573:12
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:369:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:379:7
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:303:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:342:7
+    at done (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:319:5)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:395:7)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:317:10)
+    at Immediate._onImmediate (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:347:5)
+    at process.processImmediate (node:internal/timers:485:21)
+
+2025-10-19T17:21:19.177Z - Error: ErrorLogger test
+    at Context.<anonymous> (D:\FBWebService_toTrainee\test\codeverification.spec.js:1:10688)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:372:21)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at Runner.runTest (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:455:10)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:573:12
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:369:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:379:7
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:303:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:342:7
+    at done (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:319:5)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:395:7)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:317:10)
+    at Immediate._onImmediate (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:347:5)
+    at process.processImmediate (node:internal/timers:485:21)
+
+2025-10-19T17:21:19.179Z - Error: ErrorLogger test
+    at Context.<anonymous> (D:\FBWebService_toTrainee\test\codeverification.spec.js:1:10896)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:372:21)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at Runner.runTest (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:455:10)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:573:12
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:369:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:379:7
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:303:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:342:7
+    at done (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:319:5)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:395:7)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:317:10)
+    at Immediate._onImmediate (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:347:5)
+    at process.processImmediate (node:internal/timers:485:21)
+
+2025-10-19T19:56:03.102Z - Error: ErrorLogger test
+    at Context.<anonymous> (D:\FBWebService_toTrainee\test\codeverification.spec.js:1:10509)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:372:21)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at Runner.runTest (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:455:10)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:573:12
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:369:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:379:7
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:303:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:342:7
+    at done (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:319:5)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:395:7)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:317:10)
+    at Immediate._onImmediate (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:347:5)
+    at process.processImmediate (node:internal/timers:485:21)
+
+2025-10-19T19:56:03.104Z - Error: ErrorLogger test
+    at Context.<anonymous> (D:\FBWebService_toTrainee\test\codeverification.spec.js:1:10688)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:372:21)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at Runner.runTest (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:455:10)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:573:12
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:369:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:379:7
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:303:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:342:7
+    at done (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:319:5)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:395:7)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:317:10)
+    at Immediate._onImmediate (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:347:5)
+    at process.processImmediate (node:internal/timers:485:21)
+
+2025-10-19T19:56:03.106Z - Error: ErrorLogger test
+    at Context.<anonymous> (D:\FBWebService_toTrainee\test\codeverification.spec.js:1:10896)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:372:21)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at Runner.runTest (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:455:10)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:573:12
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:369:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:379:7
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:303:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:342:7
+    at done (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:319:5)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:395:7)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:317:10)
+    at Immediate._onImmediate (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:347:5)
+    at process.processImmediate (node:internal/timers:485:21)
+
+2025-10-19T20:40:55.475Z - Error: ErrorLogger test
+    at Context.<anonymous> (D:\FBWebService_toTrainee\test\codeverification.spec.js:1:10509)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:372:21)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at Runner.runTest (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:455:10)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:573:12
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:369:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:379:7
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:303:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:342:7
+    at done (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:319:5)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:395:7)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:317:10)
+    at Immediate._onImmediate (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:347:5)
+    at process.processImmediate (node:internal/timers:485:21)
+
+2025-10-19T20:40:55.477Z - Error: ErrorLogger test
+    at Context.<anonymous> (D:\FBWebService_toTrainee\test\codeverification.spec.js:1:10688)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:372:21)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at Runner.runTest (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:455:10)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:573:12
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:369:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:379:7
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:303:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:342:7
+    at done (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:319:5)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:395:7)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:317:10)
+    at Immediate._onImmediate (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:347:5)
+    at process.processImmediate (node:internal/timers:485:21)
+
+2025-10-19T20:40:55.477Z - Error: ErrorLogger test
+    at Context.<anonymous> (D:\FBWebService_toTrainee\test\codeverification.spec.js:1:10896)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:372:21)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at Runner.runTest (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:455:10)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:573:12
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:369:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:379:7
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:303:14)
+    at D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:342:7
+    at done (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:319:5)
+    at callFn (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:395:7)
+    at Runnable.run (D:\FBWebService_toTrainee\node_modules\mocha\lib\runnable.js:364:7)
+    at next (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:317:10)
+    at Immediate._onImmediate (D:\FBWebService_toTrainee\node_modules\mocha\lib\runner.js:347:5)
+    at process.processImmediate (node:internal/timers:485:21)
+

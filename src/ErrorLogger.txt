@@ -1,0 +1,365 @@
+2025-10-18T06:26:41.295Z - Error: Seats not updated
+    at flightBookingDb.bookFlight (D:\FBWebService_toTrainee\src\model\users.js:80:25)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async fBookingService.bookFlight (D:\FBWebService_toTrainee\src\service\users.js:56:19)
+    at async D:\FBWebService_toTrainee\src\routes\routing.js:21:25
+
+2025-10-18T06:27:13.664Z - Error: Seats not updated
+    at flightBookingDb.bookFlight (D:\FBWebService_toTrainee\src\model\users.js:80:25)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async fBookingService.bookFlight (D:\FBWebService_toTrainee\src\service\users.js:56:19)
+    at async D:\FBWebService_toTrainee\src\routes\routing.js:21:25
+
+2025-10-18T06:27:39.833Z - Error: Seats not updated
+    at flightBookingDb.bookFlight (D:\FBWebService_toTrainee\src\model\users.js:80:25)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async fBookingService.bookFlight (D:\FBWebService_toTrainee\src\service\users.js:56:19)
+    at async D:\FBWebService_toTrainee\src\routes\routing.js:21:25
+
+2025-10-18T06:28:01.790Z - Error: Flight IND-101 is already full!!
+    at fBookingService.bookFlight (D:\FBWebService_toTrainee\src\service\users.js:34:21)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async D:\FBWebService_toTrainee\src\routes\routing.js:21:25
+
+2025-10-18T06:28:07.748Z - Error: Seats not updated
+    at flightBookingDb.bookFlight (D:\FBWebService_toTrainee\src\model\users.js:80:25)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async fBookingService.bookFlight (D:\FBWebService_toTrainee\src\service\users.js:56:19)
+    at async D:\FBWebService_toTrainee\src\routes\routing.js:21:25
+
+2025-10-18T06:28:27.021Z - Error: Wallet not updated
+    at flightBookingDb.bookFlight (D:\FBWebService_toTrainee\src\model\users.js:74:29)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async fBookingService.bookFlight (D:\FBWebService_toTrainee\src\service\users.js:56:19)
+    at async D:\FBWebService_toTrainee\src\routes\routing.js:21:25
+
+2025-10-18T06:28:51.524Z - Error: Wallet not updated
+    at flightBookingDb.bookFlight (D:\FBWebService_toTrainee\src\model\users.js:74:29)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async fBookingService.bookFlight (D:\FBWebService_toTrainee\src\service\users.js:56:19)
+    at async D:\FBWebService_toTrainee\src\routes\routing.js:21:25
+
+2025-10-18T06:29:19.831Z - Error: Wallet not updated
+    at flightBookingDb.bookFlight (D:\FBWebService_toTrainee\src\model\users.js:76:29)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async fBookingService.bookFlight (D:\FBWebService_toTrainee\src\service\users.js:56:19)
+    at async D:\FBWebService_toTrainee\src\routes\routing.js:21:25
+
+2025-10-18T06:30:04.603Z - Error: Wallet not updated
+    at flightBookingDb.bookFlight (D:\FBWebService_toTrainee\src\model\users.js:76:29)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async fBookingService.bookFlight (D:\FBWebService_toTrainee\src\service\users.js:56:19)
+    at async D:\FBWebService_toTrainee\src\routes\routing.js:21:25
+
+2025-10-18T06:30:37.468Z - Error: Flight IND-101 is already full!!
+    at fBookingService.bookFlight (D:\FBWebService_toTrainee\src\service\users.js:34:21)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async D:\FBWebService_toTrainee\src\routes\routing.js:21:25
+
+2025-10-19T09:26:24.044Z - Error: Flight almost Full... Only 2 left!!
+    at fBookingService.bookFlight (D:\FBWebService_toTrainee\src\service\users.js:43:21)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async D:\FBWebService_toTrainee\src\routes\routing.js:21:25
+
+2025-10-19T09:27:14.434Z - Error: Flight almost Full... Only 1 left!!
+    at fBookingService.bookFlight (D:\FBWebService_toTrainee\src\service\users.js:43:21)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async D:\FBWebService_toTrainee\src\routes\routing.js:22:25
+
+2025-10-19T09:27:24.506Z - Error: Flight almost Full... Only 1 left!!
+    at fBookingService.bookFlight (D:\FBWebService_toTrainee\src\service\users.js:43:21)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async D:\FBWebService_toTrainee\src\routes\routing.js:22:25
+
+2025-10-19T09:27:29.625Z - Error: Insufficient Wallet Amount. Add more Rs. NaN to continue booking
+    at fBookingService.bookFlight (D:\FBWebService_toTrainee\src\service\users.js:51:21)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async D:\FBWebService_toTrainee\src\routes\routing.js:22:25
+
+2025-10-19T09:28:02.873Z - Error: Insufficient Wallet Amount. Add more Rs. NaN to continue booking
+    at fBookingService.bookFlight (D:\FBWebService_toTrainee\src\service\users.js:51:21)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async D:\FBWebService_toTrainee\src\routes\routing.js:22:25
+
+2025-10-19T09:29:59.134Z - Error: Insufficient Wallet Amount. Add more Rs. NaN to continue booking
+    at fBookingService.bookFlight (D:\FBWebService_toTrainee\src\service\users.js:52:21)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async D:\FBWebService_toTrainee\src\routes\routing.js:22:25
+
+2025-10-19T09:30:32.943Z - Error: Insufficient Wallet Amount. Add more Rs. NaN to continue booking
+    at fBookingService.bookFlight (D:\FBWebService_toTrainee\src\service\users.js:53:21)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async D:\FBWebService_toTrainee\src\routes\routing.js:22:25
+
+2025-10-19T09:33:12.673Z - Error: Insufficient Wallet Amount. Add more Rs. NaN to continue booking
+    at fBookingService.bookFlight (D:\FBWebService_toTrainee\src\service\users.js:54:21)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async D:\FBWebService_toTrainee\src\routes\routing.js:22:25
+
+2025-10-19T09:33:33.268Z - Error: Insufficient Wallet Amount. Add more Rs. NaN to continue booking
+    at fBookingService.bookFlight (D:\FBWebService_toTrainee\src\service\users.js:54:21)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async D:\FBWebService_toTrainee\src\routes\routing.js:22:25
+
+2025-10-19T09:35:36.251Z - Error: Insufficient Wallet Amount. Add more Rs. NaN to continue booking
+    at fBookingService.bookFlight (D:\FBWebService_toTrainee\src\service\users.js:55:21)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async D:\FBWebService_toTrainee\src\routes\routing.js:22:25
+
+2025-10-19T09:36:19.335Z - Error: Insufficient Wallet Amount. Add more Rs. 600 to continue booking
+    at fBookingService.bookFlight (D:\FBWebService_toTrainee\src\service\users.js:55:21)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async D:\FBWebService_toTrainee\src\routes\routing.js:22:25
+
+2025-10-19T09:37:18.066Z - Error: Flight IND-101 is already full!!
+    at fBookingService.bookFlight (D:\FBWebService_toTrainee\src\service\users.js:34:21)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async D:\FBWebService_toTrainee\src\routes\routing.js:22:25
+
+2025-10-19T10:20:11.338Z - Error: No Bookings with bookingId 12345
+    at fBookingService.updateBooking (D:\FBWebService_toTrainee\src\service\users.js:87:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async D:\FBWebService_toTrainee\src\routes\routing.js:34:22
+
+2025-10-19T10:21:54.823Z - CastError: Cast to Number failed for value ":2001" (type string) at path "bookingId" for model "Flight"
+    at model.Query.exec (D:\FBWebService_toTrainee\node_modules\mongoose\lib\query.js:4498:21)
+    at Query.then (D:\FBWebService_toTrainee\node_modules\mongoose\lib\query.js:4592:15)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+
+2025-10-19T10:22:08.909Z - Error: Flight almost Full. Only 1 seat left
+    at fBookingService.updateBooking (D:\FBWebService_toTrainee\src\service\users.js:105:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async D:\FBWebService_toTrainee\src\routes\routing.js:34:22
+
+2025-10-19T10:22:15.263Z - TypeError: Cannot read properties of null (reading 'walletAmount')
+    at fBookingService.updateBooking (D:\FBWebService_toTrainee\src\service\users.js:110:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async D:\FBWebService_toTrainee\src\routes\routing.js:34:22
+
+2025-10-19T10:33:41.894Z - Error: Flight almost Full. Only 1 seat left
+    at fBookingService.updateBooking (D:\FBWebService_toTrainee\src\service\users.js:151:17)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async D:\FBWebService_toTrainee\src\routes\routing.js:34:22
+
+2025-10-19T10:33:47.632Z - Error: Booking not found inside flight details
+    at fBookingService.updateBooking (D:\FBWebService_toTrainee\src\service\users.js:159:17)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async D:\FBWebService_toTrainee\src\routes\routing.js:34:22
+
+2025-10-19T10:35:49.532Z - TypeError: Cannot read properties of undefined (reading 'customerId')
+    at fBookingService.updateBooking (D:\FBWebService_toTrainee\src\service\users.js:157:59)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async D:\FBWebService_toTrainee\src\routes\routing.js:34:22
+
+2025-10-19T10:38:17.942Z - Error: Booking not found inside flight IND-101
+    at fBookingService.updateBooking (D:\FBWebService_toTrainee\src\service\users.js:191:17)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async D:\FBWebService_toTrainee\src\routes\routing.js:34:22
+
+2025-10-19T10:39:27.121Z - Error: Booking not found inside flight IND-101
+    at fBookingService.updateBooking (D:\FBWebService_toTrainee\src\service\users.js:192:17)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async D:\FBWebService_toTrainee\src\routes\routing.js:34:22
+
+2025-10-19T10:41:02.355Z - Error: Booking not found inside flight IND-101
+    at fBookingService.updateBooking (D:\FBWebService_toTrainee\src\service\users.js:193:17)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async D:\FBWebService_toTrainee\src\routes\routing.js:34:22
+
+2025-10-19T10:41:39.732Z - Error: Insufficient Wallet Amount. Add more Rs. 600 to continue booking
+    at fBookingService.updateBooking (D:\FBWebService_toTrainee\src\service\users.js:235:17)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async D:\FBWebService_toTrainee\src\routes\routing.js:34:22
+
+2025-10-19T10:43:02.944Z - Error: Insufficient Wallet Amount. Add more Rs. 600 to continue booking
+    at fBookingService.updateBooking (D:\FBWebService_toTrainee\src\service\users.js:235:17)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async D:\FBWebService_toTrainee\src\routes\routing.js:34:22
+
+2025-10-19T10:45:04.845Z - Error: Insufficient Wallet Amount. Add more Rs. 600 to continue booking
+    at fBookingService.updateBooking (D:\FBWebService_toTrainee\src\service\users.js:235:17)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async D:\FBWebService_toTrainee\src\routes\routing.js:34:22
+
+2025-10-19T10:46:53.401Z - Error: update failed
+    at fBookingService.updateBooking (D:\FBWebService_toTrainee\src\service\users.js:243:17)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async D:\FBWebService_toTrainee\src\routes\routing.js:34:22
+
+2025-10-19T10:56:05.120Z - Error: Flight is already Full. Can't Book more tickets
+    at fBookingService.updateBooking (D:\FBWebService_toTrainee\src\service\users.js:210:17)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async D:\FBWebService_toTrainee\src\routes\routing.js:34:22
+
+2025-10-19T16:58:11.234Z - Error: Flight IND-101 is already full!!
+    at fBookingService.bookFlight (D:\FBWebService_toTrainee\src\service\users.js:34:21)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async D:\FBWebService_toTrainee\src\routes\routing.js:22:25
+
+2025-10-19T17:04:43.807Z - Error: No Bookings found for G1001 in IND-101
+    at fBookingService.customerBookingsByFlight (D:\FBWebService_toTrainee\src\service\users.js:93:20)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async D:\FBWebService_toTrainee\src\routes\routing.js:47:22
+
+2025-10-19T17:09:44.234Z - ReferenceError: flight is not defined
+    at flightBookingDb.customerBookingsByFlight (D:\FBWebService_toTrainee\src\model\users.js:104:5)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async fBookingService.customerBookingsByFlight (D:\FBWebService_toTrainee\src\service\users.js:90:29)
+    at async D:\FBWebService_toTrainee\src\routes\routing.js:47:22
+
+2025-10-19T17:13:04.958Z - Error: No Bookings found for G1001 in IND-101
+    at fBookingService.customerBookingsByFlight (D:\FBWebService_toTrainee\src\service\users.js:93:20)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async D:\FBWebService_toTrainee\src\routes\routing.js:47:22
+
+2025-10-19T17:18:13.798Z - ReferenceError: flights is not defined
+    at flightBookingDb.customerBookingsByFlight (D:\FBWebService_toTrainee\src\model\users.js:103:20)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async fBookingService.customerBookingsByFlight (D:\FBWebService_toTrainee\src\service\users.js:90:29)
+    at async D:\FBWebService_toTrainee\src\routes\routing.js:47:22
+
+2025-10-19T17:18:47.373Z - TypeError: flight.map is not a function
+    at flightBookingDb.customerBookingsByFlight (D:\FBWebService_toTrainee\src\model\users.js:103:27)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async fBookingService.customerBookingsByFlight (D:\FBWebService_toTrainee\src\service\users.js:90:29)
+    at async D:\FBWebService_toTrainee\src\routes\routing.js:47:22
+
+2025-10-19T19:59:33.305Z - TypeError: object is not a function
+    at Array.find (<anonymous>)
+    at flightBookingDb.getbookingsByFlightId (D:\FBWebService_toTrainee\src\model\users.js:112:23)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async fBookingService.getbookingsByFlightId (D:\FBWebService_toTrainee\src\service\users.js:102:21)
+    at async D:\FBWebService_toTrainee\src\routes\routing.js:57:25
+
+2025-10-19T20:02:24.134Z - MongoError: Cannot do inclusion on field bookings in exclusion projection
+    at MessageStream.messageHandler (D:\FBWebService_toTrainee\node_modules\mongodb\lib\cmap\connection.js:299:20)
+    at MessageStream.emit (node:events:519:28)
+    at processIncomingData (D:\FBWebService_toTrainee\node_modules\mongodb\lib\cmap\message_stream.js:144:12)
+    at MessageStream._write (D:\FBWebService_toTrainee\node_modules\mongodb\lib\cmap\message_stream.js:42:5)
+    at writeOrBuffer (node:internal/streams/writable:572:12)
+    at _write (node:internal/streams/writable:501:10)
+    at Writable.write (node:internal/streams/writable:510:10)
+    at Socket.ondata (node:internal/streams/readable:1009:22)
+    at Socket.emit (node:events:519:28)
+    at addChunk (node:internal/streams/readable:561:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+    at Readable.push (node:internal/streams/readable:392:5)
+    at TCP.onStreamRead (node:internal/stream_base_commons:189:23)
+
+2025-10-19T20:05:46.530Z - MongoError: Cannot do inclusion on field bookings in exclusion projection
+    at MessageStream.messageHandler (D:\FBWebService_toTrainee\node_modules\mongodb\lib\cmap\connection.js:299:20)
+    at MessageStream.emit (node:events:519:28)
+    at processIncomingData (D:\FBWebService_toTrainee\node_modules\mongodb\lib\cmap\message_stream.js:144:12)
+    at MessageStream._write (D:\FBWebService_toTrainee\node_modules\mongodb\lib\cmap\message_stream.js:42:5)
+    at writeOrBuffer (node:internal/streams/writable:572:12)
+    at _write (node:internal/streams/writable:501:10)
+    at Writable.write (node:internal/streams/writable:510:10)
+    at Socket.ondata (node:internal/streams/readable:1009:22)
+    at Socket.emit (node:events:519:28)
+    at addChunk (node:internal/streams/readable:561:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+    at Readable.push (node:internal/streams/readable:392:5)
+    at TCP.onStreamRead (node:internal/stream_base_commons:189:23)
+
+2025-10-19T20:10:19.274Z - TypeError: Assignment to constant variable.
+    at flightBookingDb.getbookingsByFlightId (D:\FBWebService_toTrainee\src\model\users.js:112:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async fBookingService.getbookingsByFlightId (D:\FBWebService_toTrainee\src\service\users.js:102:21)
+    at async D:\FBWebService_toTrainee\src\routes\routing.js:57:25
+
+2025-10-19T20:11:06.060Z - TypeError: bookings.map is not a function
+    at flightBookingDb.getbookingsByFlightId (D:\FBWebService_toTrainee\src\model\users.js:112:24)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async fBookingService.getbookingsByFlightId (D:\FBWebService_toTrainee\src\service\users.js:102:21)
+    at async D:\FBWebService_toTrainee\src\routes\routing.js:57:25
+
+2025-10-19T20:11:24.796Z - TypeError: conn.findOne(...).toArray is not a function
+    at flightBookingDb.getbookingsByFlightId (D:\FBWebService_toTrainee\src\model\users.js:111:73)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async fBookingService.getbookingsByFlightId (D:\FBWebService_toTrainee\src\service\users.js:102:21)
+    at async D:\FBWebService_toTrainee\src\routes\routing.js:57:25
+
+2025-10-19T20:13:39.212Z - MongoError: Cannot do inclusion on field bookings in exclusion projection
+    at MessageStream.messageHandler (D:\FBWebService_toTrainee\node_modules\mongodb\lib\cmap\connection.js:299:20)
+    at MessageStream.emit (node:events:519:28)
+    at processIncomingData (D:\FBWebService_toTrainee\node_modules\mongodb\lib\cmap\message_stream.js:144:12)
+    at MessageStream._write (D:\FBWebService_toTrainee\node_modules\mongodb\lib\cmap\message_stream.js:42:5)
+    at writeOrBuffer (node:internal/streams/writable:572:12)
+    at _write (node:internal/streams/writable:501:10)
+    at Writable.write (node:internal/streams/writable:510:10)
+    at Socket.ondata (node:internal/streams/readable:1009:22)
+    at Socket.emit (node:events:519:28)
+    at addChunk (node:internal/streams/readable:561:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+    at Readable.push (node:internal/streams/readable:392:5)
+    at TCP.onStreamRead (node:internal/stream_base_commons:189:23)
+
+2025-10-19T20:15:17.301Z - TypeError: bookings.map is not a function
+    at flightBookingDb.getbookingsByFlightId (D:\FBWebService_toTrainee\src\model\users.js:112:24)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async fBookingService.getbookingsByFlightId (D:\FBWebService_toTrainee\src\service\users.js:102:21)
+    at async D:\FBWebService_toTrainee\src\routes\routing.js:57:25
+
+2025-10-19T20:17:11.970Z - TypeError: bookings.toArray is not a function
+    at flightBookingDb.getbookingsByFlightId (D:\FBWebService_toTrainee\src\model\users.js:112:31)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async fBookingService.getbookingsByFlightId (D:\FBWebService_toTrainee\src\service\users.js:102:21)
+    at async D:\FBWebService_toTrainee\src\routes\routing.js:57:25
+
+2025-10-19T20:25:41.465Z - Error: Arguments must be aggregate pipeline operators
+    at Aggregate.append (D:\FBWebService_toTrainee\node_modules\mongoose\lib\aggregate.js:143:11)
+    at new Aggregate (D:\FBWebService_toTrainee\node_modules\mongoose\lib\aggregate.js:57:17)
+    at Function.aggregate (D:\FBWebService_toTrainee\node_modules\mongoose\lib\model.js:4236:21)
+    at flightBookingDb.getbookingsByFlightId (D:\FBWebService_toTrainee\src\model\users.js:111:30)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async fBookingService.getbookingsByFlightId (D:\FBWebService_toTrainee\src\service\users.js:102:21)
+    at async D:\FBWebService_toTrainee\src\routes\routing.js:57:25
+
+2025-10-19T20:28:09.552Z - MongoError: Invalid $project :: caused by :: Cannot use an expression customerId: "$bookings.customerId" in an exclusion projection
+    at MessageStream.messageHandler (D:\FBWebService_toTrainee\node_modules\mongodb\lib\cmap\connection.js:299:20)
+    at MessageStream.emit (node:events:519:28)
+    at processIncomingData (D:\FBWebService_toTrainee\node_modules\mongodb\lib\cmap\message_stream.js:144:12)
+    at MessageStream._write (D:\FBWebService_toTrainee\node_modules\mongodb\lib\cmap\message_stream.js:42:5)
+    at writeOrBuffer (node:internal/streams/writable:572:12)
+    at _write (node:internal/streams/writable:501:10)
+    at Writable.write (node:internal/streams/writable:510:10)
+    at Socket.ondata (node:internal/streams/readable:1009:22)
+    at Socket.emit (node:events:519:28)
+    at addChunk (node:internal/streams/readable:561:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+    at Readable.push (node:internal/streams/readable:392:5)
+    at TCP.onStreamRead (node:internal/stream_base_commons:189:23)
+
+2025-10-19T20:28:44.308Z - MongoError: Invalid $project :: caused by :: Cannot do exclusion on field bookings._id in inclusion projection
+    at MessageStream.messageHandler (D:\FBWebService_toTrainee\node_modules\mongodb\lib\cmap\connection.js:299:20)
+    at MessageStream.emit (node:events:519:28)
+    at processIncomingData (D:\FBWebService_toTrainee\node_modules\mongodb\lib\cmap\message_stream.js:144:12)
+    at MessageStream._write (D:\FBWebService_toTrainee\node_modules\mongodb\lib\cmap\message_stream.js:42:5)
+    at writeOrBuffer (node:internal/streams/writable:572:12)
+    at _write (node:internal/streams/writable:501:10)
+    at Writable.write (node:internal/streams/writable:510:10)
+    at Socket.ondata (node:internal/streams/readable:1009:22)
+    at Socket.emit (node:events:519:28)
+    at addChunk (node:internal/streams/readable:561:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+    at Readable.push (node:internal/streams/readable:392:5)
+    at TCP.onStreamRead (node:internal/stream_base_commons:189:23)
+
+2025-10-19T20:32:09.912Z - ReferenceError: connaggregate is not defined
+    at flightBookingDb.getbookingsByFlightId (D:\FBWebService_toTrainee\src\model\users.js:111:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async fBookingService.getbookingsByFlightId (D:\FBWebService_toTrainee\src\service\users.js:102:21)
+    at async D:\FBWebService_toTrainee\src\routes\routing.js:57:25
+
+2025-10-19T20:37:20.888Z - ReferenceError: bookings is not defined
+    at flightBookingDb.getbookingsByFlightId (D:\FBWebService_toTrainee\src\model\users.js:130:5)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async fBookingService.getbookingsByFlightId (D:\FBWebService_toTrainee\src\service\users.js:102:21)
+    at async D:\FBWebService_toTrainee\src\routes\routing.js:57:25
+
+2025-10-19T20:37:48.434Z - ReferenceError: bookings is not defined
+    at flightBookingDb.getbookingsByFlightId (D:\FBWebService_toTrainee\src\model\users.js:130:5)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async fBookingService.getbookingsByFlightId (D:\FBWebService_toTrainee\src\service\users.js:102:21)
+    at async D:\FBWebService_toTrainee\src\routes\routing.js:57:25
+
